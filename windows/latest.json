@@ -1,0 +1,20 @@
+{
+  "version": "1.7.10",
+  "notes": "B\u1ea3n n\u1ed9i b\u1ed9 v1.7.10. C\u1ea3i thi\u1ec7n m\u1edf nhi\u1ec1u t\u1ec7p t\u1eeb Explorer trong c\u00f9ng c\u1eeda s\u1ed5, h\u1ed7 tr\u1ee3 th\u00eam c\u00e1c \u0111u\u00f4i t\u01b0\u01a1ng th\u00edch PDF, b\u1ea3o v\u1ec7 t\u1ec7p ngu\u1ed3n khi l\u01b0u v\u00e0 c\u1eadp nh\u1eadt ki\u1ec3m tra ph\u00e2n quy\u1ec1n \u1edf ch\u1ebf \u0111\u1ed9 quan s\u00e1t. \u0110\u00e3 ki\u1ec3m th\u1eed t\u1ef1 \u0111\u1ed9ng tr\u00ean Linux. Ch\u01b0a nghi\u1ec7m thu Windows th\u1eadt, c\u00f2n 5 b\u00e0i ki\u1ec3m th\u1eed li\u00ean quan \u0111\u1ebfn ph\u00f4ng ch\u1eef v\u00e0 k\u00fd s\u1ed1 .NET c\u1ea7n x\u00e1c minh. H\u00e3y l\u01b0u t\u00e0i li\u1ec7u tr\u01b0\u1edbc khi n\u00e2ng c\u1ea5p. T\u1ea3i th\u1ee7 c\u00f4ng b\u1eb1ng t\u00e0i kho\u1ea3n GitHub \u0111\u01b0\u1ee3c c\u1ea5p quy\u1ec1n.",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/dongbuj/db-pdf-pro-releases/releases/download/v1.7.10/DB_PDF_Pro_v1.7.10_Setup_x64.exe",
+      "sha256": "9c4617fe73c426128a1975433cab339f1b779c85f811c580ce4005d38a7f5a65",
+      "bytes": 16020346,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVRdkV6ZTNVemFhS3dZa3dIL1VyeGo3VmU3cWxTekRHcXpVMUtaTm9KSFhwVXh3eFR0b2diUWZaQ2dteVJZQUd3bGxlYi94L2lMVkN2UUtHMVpkeGhJSU4rM2xXQWdMbnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY3MDEzCWZpbGU6REJfUERGX1Byb192MS43LjEwX1NldHVwX3g2NC5leGUJaGFzaGVkCjlaTmczRGRDNThBSmNzdFdBdXBuQ3V1ODlaYlJZUGNIT2I4VHJ0b05qSmZPVVFFQlBVdENiVmpFZGJqRGlCdnpDbjRueStJS3Frc0lZeHdvZ1kwakRBPT0K"
+    }
+  },
+  "portable": {
+    "windows-x86_64": {
+      "url": "https://github.com/dongbuj/db-pdf-pro-releases/releases/download/v1.7.10/DB_PDF_Pro_v1.7.10_Windows_x64.zip",
+      "sha256": "92ac6b7dca958319118b0f7cea49ddb3bb876b45fbbca8476274dd78a55abd49",
+      "bytes": 21861600,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVRdkV6ZTNVemFhSzNtLzZLSHZldUhheldZVG9NL25uelI1OXZQcUhPaXFRYVNwTjNSRUQrVjBxR01kd094YjlpeHN4cFhLb2NtRzRCbDlOdGxLTzZrWmZrMnMxcnlTVUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY3MDEzCWZpbGU6REJfUERGX1Byb192MS43LjEwX1dpbmRvd3NfeDY0LnppcAloYXNoZWQKVXlMMFlxRFE0NVF5ODFYUlRwM21RM3JlSWdhM1ZVZnAvUHk5SldUTHdEanFJRUVuQmpmOENJMWdNQUFZN1A5d3loYlFUcU1JSHZZYW1mZXMyRlFMQXc9PQo="
+    }
+  }
+}
