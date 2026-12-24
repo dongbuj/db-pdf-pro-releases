@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>DB PDF Pro</title>
+  <defs>
+    <linearGradient id="tile" x1="9" y1="2" x2="49" y2="63" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF882D"/><stop offset=".48" stop-color="#EF392A"/><stop offset="1" stop-color="#AC1045"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="16" y1="49" x2="42" y2="33" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#49B74A"/><stop offset="1" stop-color="#C3F57B"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="16" fill="url(#tile)"/>
+  <path d="M16 42V16a3 3 0 0 1 3-3h12c13 0 21 8 21 19s-8 19-21 19H16l10-9h5c7 0 11-4 11-10s-4-10-11-10h-6v12Z" fill="#FFF0E7"/>
+  <path d="M16 51l10-9h5c4 0 7-1.4 9-4.2L33 51Z" fill="#FFAC96"/>
+  <path d="M16 51V40l19-16v10c0 2-1 3.5-2.5 4.8Z" fill="url(#paper)"/>
+</svg>

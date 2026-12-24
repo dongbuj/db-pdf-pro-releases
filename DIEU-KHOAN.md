@@ -1,0 +1,55 @@
+# Điều khoản sử dụng DB PDF Pro
+
+Cập nhật ngày 24/12/2026. Cài đặt hoặc sử dụng DB PDF Pro nghĩa là bạn đồng ý với các điều khoản này. Nếu không đồng ý, vui lòng không cài và gỡ phần mềm.
+
+## 1. Người cung cấp
+
+- **DonB**
+- Điện thoại, Zalo: [076 808 3056](https://zalo.me/0768083056)
+- Email: dongbuj@gmail.com
+
+## 2. Quyền sử dụng
+
+- **Bản Miễn phí:** cài và dùng trên số máy tuỳ ý, kể cả cho công việc.
+- **Dùng thử:** 7 ngày đủ chức năng, một lần cho mỗi máy.
+- **Bản Đầy đủ:** mỗi giấy phép dùng cho một tài khoản trên một máy, trong thời hạn đã mua. Giấy phép Vĩnh viễn dùng được cho 5 phiên bản lớn, tính từ phiên bản lúc cấp.
+- Đổi sang máy khác thì liên hệ người cung cấp để được cấp mã mới với ngày hết hạn như cũ. Sau khi chuyển, không dùng mã trên máy cũ nữa.
+
+Phần mềm được cấp quyền sử dụng, không bán quyền sở hữu.
+
+## 3. Không được phép
+
+- Sửa phần mềm để vượt giới hạn bản quyền, tạo hoặc chia sẻ mã kích hoạt trái phép.
+- Bán lại, cho thuê hoặc phân phối bản đã bị sửa đổi.
+- Dịch ngược phần mềm, trừ khi pháp luật cho phép.
+- Dùng phần mềm để làm giả giấy tờ, mở khoá tài liệu bạn không có quyền, hoặc cho mục đích trái pháp luật.
+
+Bạn được chia sẻ nguyên vẹn bộ cài chính thức.
+
+## 4. Tài liệu của bạn
+
+Tài liệu thuộc về bạn. Bạn tự chịu trách nhiệm về nội dung và quyền chỉnh sửa. Hãy giữ bản sao của tài liệu quan trọng, và kiểm tra lại kết quả trước khi gửi đi hoặc dùng cho thủ tục. Điều này đặc biệt cần với nhận dạng chữ, chuyển đổi định dạng, trích xuất và so sánh chứng từ, vì các chức năng này có thể sai sót.
+
+## 5. Chữ ký số
+
+Chứng thư tự ký tạo trong phần mềm chỉ giúp nhận biết tài liệu có bị thay đổi hay không. Nó không thay cho chữ ký số do tổ chức được cấp phép cung cấp.
+
+## 6. Giá, thanh toán và gia hạn
+
+Giá hiện trong phần mềm là giá tham khảo tại thời điểm phát hành phiên bản đó. Giá áp dụng là giá người cung cấp xác nhận khi bạn đặt mua. Giấy phép không tự gia hạn và phần mềm không tự trừ tiền.
+
+## 7. Hết hạn và chấm dứt
+
+Khi giấy phép hết hạn, phần mềm trở về bản Miễn phí và tài liệu vẫn mở được. Vi phạm mục 3 có thể làm giấy phép bị từ chối gia hạn hoặc chuyển máy.
+
+## 8. Bảo đảm và trách nhiệm
+
+Phần mềm được cung cấp theo hiện trạng. Người cung cấp cố gắng sửa lỗi nhưng không cam kết phần mềm không có lỗi hoặc phù hợp với mọi mục đích. Trong phạm vi pháp luật cho phép, trách nhiệm bồi thường của người cung cấp không vượt quá số tiền bạn đã trả cho giấy phép đang dùng. Điều khoản này không loại trừ những quyền của người tiêu dùng mà pháp luật không cho phép loại trừ.
+
+## 9. Thành phần của bên thứ ba
+
+Phần mềm có các thành phần theo giấy phép riêng, liệt kê ở **Giấy phép thư viện** trong mục Giới thiệu. Với các thành phần đó, giấy phép của chúng được áp dụng.
+
+## 10. Thay đổi và luật áp dụng
+
+Điều khoản có thể thay đổi trong phiên bản mới. Bản đi kèm phiên bản bạn đang dùng là bản có hiệu lực. Điều khoản này theo pháp luật Việt Nam.
