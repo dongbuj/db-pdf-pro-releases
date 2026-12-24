@@ -66,7 +66,8 @@ Máy mới được **dùng thử 7 ngày** đủ mọi chức năng, không c�
 | 3 tháng | **129.000đ** |
 | 6 tháng | **229.000đ** |
 | 1 năm | **399.000đ** |
-| Vĩnh viễn (dùng cho 5 phiên bản lớn) | **990.000đ** |
+| Vĩnh viễn (dùng mãi, kèm 2 năm cập nhật) | **990.000đ** |
+| Thêm 2 năm cập nhật (cho gói Vĩnh viễn) | **490.000đ** |
 | Nhiều máy | **Liên hệ** |
 
 Mỗi giấy phép dùng cho một tài khoản trên một máy. Đổi máy được cấp mã mới, giữ nguyên ngày hết hạn.

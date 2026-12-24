@@ -22,7 +22,8 @@ Hết hạn thì phần mềm trở về bản Miễn phí. Tài liệu của b�
 | 3 tháng | **129.000đ** |
 | 6 tháng | **229.000đ** |
 | 1 năm | **399.000đ** |
-| Vĩnh viễn (dùng cho 5 phiên bản lớn) | **990.000đ** |
+| Vĩnh viễn (dùng mãi, kèm 2 năm cập nhật) | **990.000đ** |
+| Thêm 2 năm cập nhật (cho gói Vĩnh viễn) | **490.000đ** |
 | Nhiều máy | **Liên hệ** |
 
 1. Mở **Cài đặt** → **Tài khoản**, tạo tài khoản bằng email hoặc số điện thoại. Lưu lại mã khôi phục.
@@ -30,6 +31,8 @@ Hết hạn thì phần mềm trở về bản Miễn phí. Tài liệu của b�
 3. Dán mã nhận được vào ô **Nhập mã nhận được**, rồi bấm **Lưu giấy phép**.
 
 Kích hoạt không cần mạng. Gia hạn làm giống như trên. Gửi yêu cầu trước khi hết hạn, thời gian còn lại được cộng tiếp.
+
+Gói **Vĩnh viễn** dùng mãi, kèm 2 năm cập nhật. Hết 2 năm, phần mềm vẫn đủ chức năng ở bản đang dùng. Muốn nhận bản mới thì mua thêm 2 năm cập nhật, cũng bằng **Chép yêu cầu**.
 
 ## Cập nhật
 
@@ -42,7 +45,7 @@ Lưu tài liệu trước khi cập nhật. Tài khoản, giấy phép và cài 
 
 1. Trên máy cũ: mở **Bản quyền** → **Đổi máy hoặc cài lại Windows**, bấm **Chép thông tin đổi máy** và gửi cho người bán.
 2. Trên máy mới: cài phần mềm, tạo tài khoản cùng email hoặc số điện thoại, rồi gửi yêu cầu kích hoạt.
-3. Nhập mã mới. Ngày hết hạn không đổi.
+3. Nhập mã mới. Ngày hết hạn và thời hạn cập nhật không đổi. Gói Vĩnh viễn đã hết thời hạn cập nhật thì cài bản phát hành trong thời hạn, các bản cũ có tại github.com/dongbuj/db-pdf-pro-releases/releases.
 
 Máy cũ đã hỏng thì gửi yêu cầu từ máy mới và báo cho người bán.
 
@@ -50,6 +53,8 @@ Máy cũ đã hỏng thì gửi yêu cầu từ máy mới và báo cho người
 
 - **Quên mật khẩu tài khoản:** dùng mã khôi phục đã lưu ở mục **Tài khoản**.
 - **Phần mềm báo cần kiểm tra đồng hồ:** chỉnh đúng ngày giờ Windows, rồi làm theo hướng dẫn trong mục **Bản quyền**.
+- **Bản mới báo giấy phép đã hết thời hạn cập nhật:** gỡ bản mới rồi cài lại bản phát hành trong thời hạn. Tài khoản và giấy phép còn nguyên. Hoặc mua thêm cập nhật.
+- **Phần mềm báo Windows không mở được tài khoản hoặc giấy phép:** thường do mật khẩu Windows bị đặt lại. Tạo lại tài khoản với cùng email hoặc số điện thoại, rồi gửi yêu cầu kích hoạt mới cho người bán.
 - **Mất điện khi đang làm:** mở **Phục hồi bản nháp**.
 - **Lỡ lưu đè:** mở **Phục hồi bản nháp**, mục Bản trước khi lưu.
 - **Lỗi khác:** mở **Giới thiệu và chẩn đoán**, bấm **Sao chép báo cáo** và gửi cho người bán. Báo cáo không có tên hay nội dung tài liệu.

@@ -12,8 +12,10 @@ Cập nhật ngày 24/12/2026. Cài đặt hoặc sử dụng DB PDF Pro nghĩa 
 
 - **Bản Miễn phí:** cài và dùng trên số máy tuỳ ý, kể cả cho công việc.
 - **Dùng thử:** 7 ngày đủ chức năng, một lần cho mỗi máy.
-- **Bản Đầy đủ:** mỗi giấy phép dùng cho một tài khoản trên một máy, trong thời hạn đã mua. Giấy phép Vĩnh viễn dùng được cho 5 phiên bản lớn, tính từ phiên bản lúc cấp.
-- Đổi sang máy khác thì liên hệ người cung cấp để được cấp mã mới với ngày hết hạn như cũ. Sau khi chuyển, không dùng mã trên máy cũ nữa.
+- **Bản Đầy đủ:** mỗi giấy phép dùng cho một tài khoản trên một máy, trong thời hạn đã mua, gồm mọi bản cập nhật phát hành trong thời hạn đó.
+- **Giấy phép Vĩnh viễn:** dùng không giới hạn thời gian với các bản phát hành trong 2 năm kể từ ngày bắt đầu giấy phép. Hết 2 năm, bạn vẫn dùng đủ chức năng ở bản đã cài và các bản phát hành trong thời hạn. Muốn dùng bản phát hành sau đó thì mua thêm cập nhật, mỗi lần 2 năm, tính nối tiếp nếu mua trước khi hết và tính từ ngày mua nếu đã hết. Ngày cuối được cập nhật hiện trong **Bản quyền**.
+- Người cung cấp không cam kết trước số lượng bản cập nhật hay chức năng sẽ có trong thời hạn đó.
+- Đổi sang máy khác thì liên hệ người cung cấp để được cấp mã mới với ngày hết hạn và thời hạn cập nhật như cũ. Sau khi chuyển, không dùng mã trên máy cũ nữa.
 
 Phần mềm được cấp quyền sử dụng, không bán quyền sở hữu.
 
@@ -40,7 +42,7 @@ Giá hiện trong phần mềm là giá tham khảo tại thời điểm phát h
 
 ## 7. Hết hạn và chấm dứt
 
-Khi giấy phép hết hạn, phần mềm trở về bản Miễn phí và tài liệu vẫn mở được. Vi phạm mục 3 có thể làm giấy phép bị từ chối gia hạn hoặc chuyển máy.
+Khi giấy phép hết hạn, phần mềm trở về bản Miễn phí và tài liệu vẫn mở được. Phần mềm không tự cài bản phát hành sau thời hạn cập nhật của giấy phép Vĩnh viễn. Nếu bạn tự cài bản đó, nó chạy ở chế độ Miễn phí cho tới khi bạn mua thêm cập nhật hoặc cài lại bản trong thời hạn. Vi phạm mục 3 có thể làm giấy phép bị từ chối gia hạn hoặc chuyển máy.
 
 ## 8. Bảo đảm và trách nhiệm
 
