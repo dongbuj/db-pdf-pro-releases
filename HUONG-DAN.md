@@ -49,6 +49,14 @@ Lưu tài liệu trước khi cập nhật. Tài khoản, giấy phép và cài 
 
 Máy cũ đã hỏng thì gửi yêu cầu từ máy mới và báo cho người bán.
 
+## Kiểm tra tệp có bị sửa hay không
+
+1. Mở tệp nhận được, chưa sửa gì, rồi bấm **Dấu hiệu chỉnh sửa** cạnh nút **Kiểm tra chữ ký**.
+2. **Dấu vết rõ** là chỗ tệp còn giữ nội dung cũ, ví dụ số tiền trước khi đổi. **Cần xem** là chỗ đáng ngờ nhưng có thể có lý do bình thường.
+3. Bấm từng dòng để xem vị trí trên trang. Nếu tệp còn bản cũ, bấm **Lưu bản trước…** để lấy bản đó ra.
+
+Không thấy dấu hiệu không có nghĩa là tệp chưa từng bị sửa. Với chứng từ quan trọng, hãy đối chiếu với nơi phát hành.
+
 ## Khi gặp trục trặc
 
 - **Quên mật khẩu tài khoản:** dùng mã khôi phục đã lưu ở mục **Tài khoản**.

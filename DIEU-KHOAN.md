@@ -1,6 +1,6 @@
 # Điều khoản sử dụng DB PDF Pro
 
-Cập nhật ngày 24/12/2026. Cài đặt hoặc sử dụng DB PDF Pro nghĩa là bạn đồng ý với các điều khoản này. Nếu không đồng ý, vui lòng không cài và gỡ phần mềm.
+Cập nhật ngày 26/12/2026. Cài đặt hoặc sử dụng DB PDF Pro nghĩa là bạn đồng ý với các điều khoản này. Nếu không đồng ý, vui lòng không cài và gỡ phần mềm.
 
 ## 1. Người cung cấp
 
@@ -17,16 +17,18 @@ Cập nhật ngày 24/12/2026. Cài đặt hoặc sử dụng DB PDF Pro nghĩa 
 - Người cung cấp không cam kết trước số lượng bản cập nhật hay chức năng sẽ có trong thời hạn đó.
 - Đổi sang máy khác thì liên hệ người cung cấp để được cấp mã mới với ngày hết hạn và thời hạn cập nhật như cũ. Sau khi chuyển, không dùng mã trên máy cũ nữa.
 
-Phần mềm được cấp quyền sử dụng, không bán quyền sở hữu.
+© 2026 DonB. Giữ mọi quyền. Phần mềm được cấp quyền sử dụng, không bán quyền sở hữu. Mã chương trình, giao diện, biểu tượng và tài liệu hướng dẫn thuộc về người cung cấp, trừ các thành phần của bên thứ ba ở mục 9.
 
 ## 3. Không được phép
 
 - Sửa phần mềm để vượt giới hạn bản quyền, tạo hoặc chia sẻ mã kích hoạt trái phép.
+- Sao chép, sửa đổi hoặc phát triển tiếp phần mềm hay một phần của nó, ngoài việc cài đặt và sao lưu cần thiết để sử dụng.
 - Bán lại, cho thuê hoặc phân phối bản đã bị sửa đổi.
-- Dịch ngược phần mềm, trừ khi pháp luật cho phép.
+- Dịch ngược, giải nén hoặc trích mã chương trình, trừ khi pháp luật cho phép.
+- Đưa phần mềm, mã chương trình hoặc phần trích từ đó vào công cụ AI hay công cụ tự động khác để làm lại phần mềm, tạo sản phẩm tương tự hoặc huấn luyện mô hình.
 - Dùng phần mềm để làm giả giấy tờ, mở khoá tài liệu bạn không có quyền, hoặc cho mục đích trái pháp luật.
 
-Bạn được chia sẻ nguyên vẹn bộ cài chính thức.
+Bạn được chia sẻ nguyên vẹn bộ cài chính thức. Bạn cũng được dùng công cụ AI với tài liệu của chính mình và để hỏi cách dùng phần mềm.
 
 ## 4. Tài liệu của bạn
 

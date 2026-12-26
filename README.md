@@ -44,6 +44,7 @@ Dãy mã nhận được phải giống trong tệp `.sha256` cùng phiên bản
 | Chuyển PDF sang Word, ảnh 300 DPI, ảnh sang PDF, nén | | ✅ |
 | Xử lý hàng loạt nhiều tệp | | ✅ |
 | So sánh hai tệp PDF | | ✅ |
+| Kiểm tra dấu hiệu tệp PDF đã bị chỉnh sửa | | ✅ |
 | Đọc và sửa mã QR, mã vạch | | ✅ |
 | Kiểm tra bộ chứng từ Booking, SI, B/L, Invoice, Packing list | | ✅ |
 
@@ -99,4 +100,4 @@ Khi báo lỗi, mở **Giới thiệu và chẩn đoán** trong phần mềm và
 
 ---
 
-<sub>DB PDF Pro là phần mềm có bản quyền, kho này chỉ dùng để phát hành và không chứa mã nguồn. Giấy phép của các thư viện đi kèm xem trong phần mềm, mục Giới thiệu và chẩn đoán.</sub>
+<sub>© 2026 DonB. Giữ mọi quyền. DB PDF Pro là phần mềm có bản quyền, kho này chỉ dùng để phát hành và không chứa mã nguồn. Không được sao chép, dịch ngược hoặc đưa mã chương trình vào công cụ AI để tạo sản phẩm tương tự, xem [Điều khoản sử dụng](DIEU-KHOAN.md). Giấy phép của các thư viện đi kèm xem trong phần mềm, mục Giới thiệu và chẩn đoán.</sub>
