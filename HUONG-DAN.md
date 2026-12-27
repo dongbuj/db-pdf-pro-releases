@@ -49,6 +49,27 @@ Lưu tài liệu trước khi cập nhật. Tài khoản, giấy phép và cài 
 
 Máy cũ đã hỏng thì gửi yêu cầu từ máy mới và báo cho người bán.
 
+## Bảng tổng hợp booking, B/L ra Excel
+
+1. Bấm **Bảng tổng hợp** trong tab **Chứng từ B/L**, hoặc Ctrl+K rồi gõ "bảng tổng hợp".
+2. Thêm nhiều tệp, cả thư mục, hoặc các tệp đang mở. Mỗi chứng từ thành một dòng.
+3. Ô vàng là chỗ nên xem lại. Bấm đúp vào ô để sửa. Bản quét thì bấm **Nhận dạng chữ**.
+4. Bấm **Xuất Excel…** hoặc **Chép bảng** rồi dán vào bảng tính đang dùng.
+
+Bảng không tự lưu. Hãy xuất Excel trước khi đóng phần mềm.
+
+## Điền Container Packing List
+
+Nhiều hãng tàu gửi kèm trang Container Packing List trống trong tệp booking. Mở tệp đó rồi bấm **Điền Packing List**: phần mềm xoay thẳng trang, điền chủ hàng, số booking, tàu, chuyến, cảng, tên hàng và nhiệt độ. Hãy đối chiếu lại, rồi tự điền số container, số seal và trọng lượng.
+
+## Chuyển bảng trong PDF sang Excel
+
+1. Bấm **PDF → Excel** trong tab **Chuyển đổi**, chọn trang.
+2. **Xếp vào Excel**: mỗi bảng một trang tính, mọi bảng trong một trang tính, hoặc cả trang kèm chữ ngoài bảng.
+3. **Số trong tệp viết kiểu**: để **Tự nhận**. Nếu phần mềm báo có ô chưa rõ kiểu số, chọn 1,234.56 hoặc 1.234,56 rồi xuất lại.
+
+Trang quét cần **Nhận dạng chữ (OCR)** trước. Hãy đối chiếu số liệu quan trọng với bản PDF trước khi dùng. Nhiều tệp cùng lúc thì dùng **Xử lý hàng loạt**.
+
 ## Kiểm tra tệp có bị sửa hay không
 
 1. Mở tệp nhận được, chưa sửa gì, rồi bấm **Dấu hiệu chỉnh sửa** cạnh nút **Kiểm tra chữ ký**.

@@ -37,16 +37,18 @@ Dãy mã nhận được phải giống trong tệp `.sha256` cùng phiên bản
 | Bản nháp tự động, giữ bản trước khi lưu | ✅ | ✅ |
 | Xuất ảnh PNG 150 DPI và văn bản TXT | ✅ | ✅ |
 | Sửa chữ, bảng, ảnh và đối tượng có sẵn trong PDF | | ✅ |
+| Thêm chữ và hình vào trang, lưu thành chữ thật chọn và chép được | | ✅ |
 | Tô sáng, ghi chú, con dấu, chữ ký, ký số | | ✅ |
 | Đặt mật khẩu, che nội dung mật, xoá metadata | | ✅ |
 | Đóng và gỡ watermark, đầu trang, số trang | | ✅ |
 | Nhận dạng chữ (OCR) tiếng Việt và tiếng Anh, không cần mạng | | ✅ |
-| Chuyển PDF sang Word, ảnh 300 DPI, ảnh sang PDF, nén | | ✅ |
+| Chuyển PDF sang Word và Excel, ảnh 300 DPI, ảnh sang PDF, nén | | ✅ |
 | Xử lý hàng loạt nhiều tệp | | ✅ |
 | So sánh hai tệp PDF | | ✅ |
 | Kiểm tra dấu hiệu tệp PDF đã bị chỉnh sửa | | ✅ |
 | Đọc và sửa mã QR, mã vạch | | ✅ |
 | Kiểm tra bộ chứng từ Booking, SI, B/L, Invoice, Packing list | | ✅ |
+| Bảng tổng hợp nhiều booking, B/L ra Excel | | ✅ |
 
 Máy mới được **dùng thử 7 ngày** đủ mọi chức năng, không cần thẻ thanh toán. Hết hạn thì phần mềm trở về bản Miễn phí, tài liệu vẫn mở được.
 
