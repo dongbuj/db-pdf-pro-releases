@@ -11,28 +11,38 @@
 
 - **Miễn phí:** mở và xem, xoay, sắp xếp, gộp, tách trang, lưu, in, xuất ảnh PNG 150 DPI và văn bản TXT. Không giới hạn thời gian.
 - **Dùng thử:** đủ mọi chức năng trong 7 ngày, một lần cho mỗi máy.
-- **Đầy đủ:** đủ mọi chức năng theo thời hạn đã mua. Một mã dùng cho một tài khoản trên một máy.
+- **Đầy đủ:** đủ mọi chức năng theo thời hạn đã mua. Mỗi máy có một mã riêng, gắn với tài khoản của bạn.
 
 Hết hạn thì phần mềm trở về bản Miễn phí. Tài liệu của bạn không bị khoá hay xoá.
 
 ## Mua và kích hoạt
 
-| Thời hạn | Giá |
+| Gói | Giá |
 |---|--:|
-| 3 tháng | **129.000đ** |
-| 6 tháng | **229.000đ** |
-| 1 năm | **399.000đ** |
-| Vĩnh viễn (dùng mãi, kèm 2 năm cập nhật) | **990.000đ** |
-| Thêm 2 năm cập nhật (cho gói Vĩnh viễn) | **490.000đ** |
-| Nhiều máy | **Liên hệ** |
+| 6 tháng (cho 1 máy) | **229.000đ** |
+| 1 năm (cho 1 máy, thêm máy thứ hai 100.000đ) | **399.000đ** |
+| Mua một lần (dùng mãi trên 2 máy, kèm 2 năm cập nhật) | **1.290.000đ** |
+| Gia hạn cập nhật 2 năm (cho gói Mua một lần, không bắt buộc) | **490.000đ** |
+| Công ty, 5–9 máy (mỗi máy một năm) | **339.000đ** |
+| Công ty, từ 10 máy (mỗi máy một năm) | **299.000đ** |
 
 1. Mở **Cài đặt** → **Tài khoản**, tạo tài khoản bằng email hoặc số điện thoại. Lưu lại mã khôi phục.
 2. Mở **Cài đặt** → **Bản quyền**, bấm **Chép yêu cầu** và gửi nội dung đó cho người bán, kèm gói muốn mua.
-3. Dán mã nhận được vào ô **Nhập mã nhận được**, rồi bấm **Lưu giấy phép**.
+3. Dán cả tin nhắn nhận được vào ô **Nhập mã nhận được**, rồi bấm **Lưu giấy phép**. Phần mềm tự tìm mã của máy đang dùng.
 
 Kích hoạt không cần mạng. Gia hạn làm giống như trên. Gửi yêu cầu trước khi hết hạn, thời gian còn lại được cộng tiếp.
 
-Gói **Vĩnh viễn** dùng mãi, kèm 2 năm cập nhật. Hết 2 năm, phần mềm vẫn đủ chức năng ở bản đang dùng. Muốn nhận bản mới thì mua thêm 2 năm cập nhật, cũng bằng **Chép yêu cầu**.
+Gói **Mua một lần** dùng mãi, kèm 2 năm cập nhật. Hết 2 năm, phần mềm vẫn dùng bình thường, đủ chức năng ở bản đang dùng. Muốn nhận bản mới thì gia hạn cập nhật 2 năm, cũng bằng **Chép yêu cầu**.
+
+## Dùng trên máy thứ hai
+
+Gói **Mua một lần** dùng được trên 2 máy của cùng một người. Gói **1 năm** thêm được máy thứ hai.
+
+1. Trên máy thứ hai: cài phần mềm, tạo tài khoản bằng **đúng email hoặc số điện thoại** của máy đầu.
+2. Bấm **Chép yêu cầu** và gửi cho người bán.
+3. Dán cả tin nhắn nhận được, bấm **Lưu giấy phép**.
+
+Máy thứ hai có cùng ngày hết hạn và thời hạn cập nhật với máy đầu. Khi gia hạn, bạn nhận một tin nhắn có mã của cả hai máy: dán cùng tin nhắn đó trên từng máy.
 
 ## Cập nhật
 
@@ -45,9 +55,9 @@ Lưu tài liệu trước khi cập nhật. Tài khoản, giấy phép và cài 
 
 1. Trên máy cũ: mở **Bản quyền** → **Đổi máy hoặc cài lại Windows**, bấm **Chép thông tin đổi máy** và gửi cho người bán.
 2. Trên máy mới: cài phần mềm, tạo tài khoản cùng email hoặc số điện thoại, rồi gửi yêu cầu kích hoạt.
-3. Nhập mã mới. Ngày hết hạn và thời hạn cập nhật không đổi. Gói Vĩnh viễn đã hết thời hạn cập nhật thì cài bản phát hành trong thời hạn, các bản cũ có tại github.com/dongbuj/db-pdf-pro-releases/releases.
+3. Nhập mã mới. Ngày hết hạn và thời hạn cập nhật không đổi. Gói Mua một lần đã hết thời hạn cập nhật thì cài bản phát hành trong thời hạn, các bản cũ có tại github.com/dongbuj/db-pdf-pro-releases/releases.
 
-Máy cũ đã hỏng thì gửi yêu cầu từ máy mới và báo cho người bán.
+Đổi máy miễn phí 2 lần trong 12 tháng. Máy cũ đã hỏng thì gửi yêu cầu từ máy mới và báo cho người bán.
 
 ## Bảng tổng hợp booking, B/L ra Excel
 
@@ -82,7 +92,7 @@ Không thấy dấu hiệu không có nghĩa là tệp chưa từng bị sửa. 
 
 - **Quên mật khẩu tài khoản:** dùng mã khôi phục đã lưu ở mục **Tài khoản**.
 - **Phần mềm báo cần kiểm tra đồng hồ:** chỉnh đúng ngày giờ Windows, rồi làm theo hướng dẫn trong mục **Bản quyền**.
-- **Bản mới báo giấy phép đã hết thời hạn cập nhật:** gỡ bản mới rồi cài lại bản phát hành trong thời hạn. Tài khoản và giấy phép còn nguyên. Hoặc mua thêm cập nhật.
+- **Bản mới báo giấy phép đã hết thời hạn cập nhật:** gỡ bản mới rồi cài lại bản phát hành trong thời hạn. Tài khoản và giấy phép còn nguyên. Hoặc gia hạn cập nhật.
 - **Phần mềm báo Windows không mở được tài khoản hoặc giấy phép:** thường do mật khẩu Windows bị đặt lại. Tạo lại tài khoản với cùng email hoặc số điện thoại, rồi gửi yêu cầu kích hoạt mới cho người bán.
 - **Mất điện khi đang làm:** mở **Phục hồi bản nháp**.
 - **Lỡ lưu đè:** mở **Phục hồi bản nháp**, mục Bản trước khi lưu.

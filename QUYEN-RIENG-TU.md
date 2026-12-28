@@ -1,8 +1,8 @@
 # Quyền riêng tư
 
-Cập nhật ngày 24/12/2026.
+Cập nhật ngày 27/12/2026.
 
-**Tài liệu của bạn không rời khỏi máy.** Mọi việc xem, sửa, nhận dạng chữ, chuyển đổi và so sánh đều chạy trên máy. Phần mềm không có quảng cáo, không theo dõi và không tự gửi báo cáo lỗi.
+**Phần mềm không gửi tài liệu của bạn đi đâu.** Mọi việc xem, sửa, nhận dạng chữ, chuyển đổi và so sánh đều chạy trên máy. Phần mềm không có quảng cáo, không theo dõi và không tự gửi báo cáo lỗi.
 
 ## Khi nào phần mềm kết nối mạng
 
@@ -12,6 +12,12 @@ Mặc định phần mềm hỏi trước khi kết nối. Bạn có thể đổ
 - **Tải phông chữ:** kết nối tới kho Google Fonts trên GitHub, khi bạn chọn tải.
 
 Các kết nối này không gửi tài liệu, tên tệp, tài khoản hay mã máy. Như mọi trang web, GitHub thấy địa chỉ mạng của bạn và xử lý theo chính sách của họ.
+
+Nút **Nhắn Zalo** và **Gửi email** chỉ mở trình duyệt hoặc ứng dụng thư của bạn.
+
+## Thành phần của Windows
+
+Giao diện được hiện bằng Microsoft Edge WebView2, một thành phần của Windows. Microsoft tự cập nhật nó và có thể nhận dữ liệu chẩn đoán theo cài đặt quyền riêng tư của Windows. Khi thành phần này gặp sự cố, báo cáo Windows gửi Microsoft có thể chứa một phần bộ nhớ lúc đó. Muốn hạn chế, mở phần **Quyền riêng tư** trong Cài đặt của Windows, mục chẩn đoán và phản hồi, rồi tắt dữ liệu chẩn đoán tuỳ chọn.
 
 ## Dữ liệu lưu trên máy
 

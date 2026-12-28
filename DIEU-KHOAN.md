@@ -1,6 +1,6 @@
 # Điều khoản sử dụng DB PDF Pro
 
-Cập nhật ngày 26/12/2026. Cài đặt hoặc sử dụng DB PDF Pro nghĩa là bạn đồng ý với các điều khoản này. Nếu không đồng ý, vui lòng không cài và gỡ phần mềm.
+Cập nhật ngày 28/12/2026. Cài đặt hoặc sử dụng DB PDF Pro nghĩa là bạn đồng ý với các điều khoản này. Nếu không đồng ý, vui lòng không cài và gỡ phần mềm.
 
 ## 1. Người cung cấp
 
@@ -12,10 +12,12 @@ Cập nhật ngày 26/12/2026. Cài đặt hoặc sử dụng DB PDF Pro nghĩa 
 
 - **Bản Miễn phí:** cài và dùng trên số máy tuỳ ý, kể cả cho công việc.
 - **Dùng thử:** 7 ngày đủ chức năng, một lần cho mỗi máy.
-- **Bản Đầy đủ:** mỗi giấy phép dùng cho một tài khoản trên một máy, trong thời hạn đã mua, gồm mọi bản cập nhật phát hành trong thời hạn đó.
-- **Giấy phép Vĩnh viễn:** dùng không giới hạn thời gian với các bản phát hành trong 2 năm kể từ ngày bắt đầu giấy phép. Hết 2 năm, bạn vẫn dùng đủ chức năng ở bản đã cài và các bản phát hành trong thời hạn. Muốn dùng bản phát hành sau đó thì mua thêm cập nhật, mỗi lần 2 năm, tính nối tiếp nếu mua trước khi hết và tính từ ngày mua nếu đã hết. Ngày cuối được cập nhật hiện trong **Bản quyền**.
+- **Bản Đầy đủ có thời hạn (6 tháng, 1 năm):** dùng cho một tài khoản trên một máy, trong thời hạn đã mua, gồm mọi bản cập nhật phát hành trong thời hạn đó. Gói 1 năm được mua thêm máy thứ hai.
+- **Gói Mua một lần:** dùng trên tối đa hai máy, không giới hạn thời gian với các bản phát hành trong 2 năm kể từ ngày bắt đầu giấy phép. Hết 2 năm, bạn vẫn dùng đủ chức năng ở bản đã cài và các bản phát hành trong thời hạn. Gia hạn cập nhật là tuỳ chọn. Muốn dùng bản phát hành sau đó thì gia hạn cập nhật, mỗi lần 2 năm cho mọi máy trong gói, tính nối tiếp nếu gia hạn trước khi hết và tính từ ngày mua nếu đã hết. Ngày cuối được cập nhật hiện trong **Bản quyền**.
+- **Hai máy trong một gói** phải do cùng một người dùng, với cùng một tài khoản. Hai người dùng thì cần hai giấy phép. Máy thêm sau có cùng ngày hết hạn và thời hạn cập nhật với máy đầu.
+- **Gói công ty:** tính theo số máy đã mua, mỗi máy một mã, mọi mã dùng chung một tài khoản. Số máy ghi trong tin nhắn cấp mã.
 - Người cung cấp không cam kết trước số lượng bản cập nhật hay chức năng sẽ có trong thời hạn đó.
-- Đổi sang máy khác thì liên hệ người cung cấp để được cấp mã mới với ngày hết hạn và thời hạn cập nhật như cũ. Sau khi chuyển, không dùng mã trên máy cũ nữa.
+- Đổi sang máy khác thì liên hệ người cung cấp để được cấp mã mới với ngày hết hạn và thời hạn cập nhật như cũ. Đổi máy miễn phí 2 lần trong 12 tháng cho mỗi gói, nhiều hơn thì người cung cấp xem xét từng trường hợp. Sau khi chuyển, không dùng mã trên máy cũ nữa.
 
 © 2026 DonB. Giữ mọi quyền. Phần mềm được cấp quyền sử dụng, không bán quyền sở hữu. Mã chương trình, giao diện, biểu tượng và tài liệu hướng dẫn thuộc về người cung cấp, trừ các thành phần của bên thứ ba ở mục 9.
 
@@ -44,7 +46,7 @@ Giá hiện trong phần mềm là giá tham khảo tại thời điểm phát h
 
 ## 7. Hết hạn và chấm dứt
 
-Khi giấy phép hết hạn, phần mềm trở về bản Miễn phí và tài liệu vẫn mở được. Phần mềm không tự cài bản phát hành sau thời hạn cập nhật của giấy phép Vĩnh viễn. Nếu bạn tự cài bản đó, nó chạy ở chế độ Miễn phí cho tới khi bạn mua thêm cập nhật hoặc cài lại bản trong thời hạn. Vi phạm mục 3 có thể làm giấy phép bị từ chối gia hạn hoặc chuyển máy.
+Khi giấy phép hết hạn, phần mềm trở về bản Miễn phí và tài liệu vẫn mở được. Phần mềm không tự cài bản phát hành sau thời hạn cập nhật của gói Mua một lần. Nếu bạn tự cài bản đó, nó chạy ở chế độ Miễn phí cho tới khi bạn gia hạn cập nhật hoặc cài lại bản trong thời hạn. Vi phạm mục 3 có thể làm giấy phép bị từ chối gia hạn hoặc chuyển máy.
 
 ## 8. Bảo đảm và trách nhiệm
 

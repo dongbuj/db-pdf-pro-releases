@@ -64,18 +64,18 @@ Máy mới được **dùng thử 7 ngày** đủ mọi chức năng, không c�
 
 ## Giá bản Đầy đủ
 
-| Thời hạn | Giá |
+| Gói | Giá |
 |---|--:|
-| 3 tháng | **129.000đ** |
-| 6 tháng | **229.000đ** |
-| 1 năm | **399.000đ** |
-| Vĩnh viễn (dùng mãi, kèm 2 năm cập nhật) | **990.000đ** |
-| Thêm 2 năm cập nhật (cho gói Vĩnh viễn) | **490.000đ** |
-| Nhiều máy | **Liên hệ** |
+| 6 tháng (cho 1 máy) | **229.000đ** |
+| 1 năm (cho 1 máy, thêm máy thứ hai 100.000đ) | **399.000đ** |
+| Mua một lần (dùng mãi trên 2 máy, kèm 2 năm cập nhật) | **1.290.000đ** |
+| Gia hạn cập nhật 2 năm (cho gói Mua một lần, không bắt buộc) | **490.000đ** |
+| Công ty, 5–9 máy (mỗi máy một năm) | **339.000đ** |
+| Công ty, từ 10 máy (mỗi máy một năm) | **299.000đ** |
 
-Mỗi giấy phép dùng cho một tài khoản trên một máy. Đổi máy được cấp mã mới, giữ nguyên ngày hết hạn.
+Gói 6 tháng và 1 năm dùng trên một máy, gói 1 năm thêm được máy thứ hai. Gói Mua một lần dùng mãi trên hai máy của cùng một người: hết 2 năm cập nhật, phần mềm vẫn dùng bình thường. Đổi máy được cấp mã mới, giữ nguyên ngày hết hạn.
 
-**Cách mua:** trong phần mềm, tạo tài khoản ở **Cài đặt → Tài khoản**, mở **Bản quyền**, bấm **Chép yêu cầu** và gửi cho người bán kèm gói muốn mua. Dán mã nhận được là dùng được ngay, không cần mạng.
+**Cách mua:** trong phần mềm, tạo tài khoản ở **Cài đặt → Tài khoản**, mở **Bản quyền**, bấm **Chép yêu cầu** và gửi cho người bán kèm gói muốn mua. Dán tin nhắn nhận được là dùng được ngay, không cần mạng.
 
 ## Cập nhật
 
